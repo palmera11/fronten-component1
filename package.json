@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:all": "sh -c \"npm --prefix ../backend\\ miau\\ 3 run dev & npm run dev\"",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview"
